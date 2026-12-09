@@ -1,13 +1,37 @@
 # Reel 7 Final: The One Who Grows With You
 
-*Made December 6, 2026, from my own idea. The English version is final (December 6, 2026). I write scripts in English first and say them in Telugu in my own words when I film. When I film, this script changes first to the words I said on camera, so the captions only carry what I said. The Telugu version is not written yet. Not pushed to Instagram: not filmed yet.*
+*Made December 6, 2026, from my own idea. The English version is final (December 6, 2026). I write scripts in English first and say them in Telugu in my own words when I film. When I film, this script changes first to the words I said on camera, so the captions only carry what I said. Not filmed yet.*
+
+*Updated December 9, 2026: I wrote the Telugu (Tenglish) myself; it is now the script above. The English it came from is kept below.*
 
 **Series:** Deep Things. **Pillar:** How people connect. **Length:** about 41 s (to check when filmed).
 **Format:** talking head, to the lens, "you" throughout, one personal line (my wife, unnamed), a send line and a follow line. No cutaways, no research claims. No spoken sign-off; the sign-off card stays.
 
 ---
 
-## Final script (what I say, English)
+## Final script (what I say)
+
+idi metho kalisi edigina valla kosam.
+
+Ee roju Deep Things lo, the one who grows with you.
+
+Mana close family kani/friend kani grow avuthunte chudatam special.
+Adi mana valla grow ayithe, inka special ga untundi.
+
+Nenu emotionally grow ayyanu. Better ga communicate chesthunnanu. Naa wife valla.
+
+Konthamandiki, vallu manaki entha important o teliyadu.
+Anduke vallaki cheppandi: "Nenu mee valla grow ayyanu ani"
+
+Meeku ilanti person unte, send them this video, and inka kavalante follow cheyyandi.
+
+· · ·
+
+మీతో. మీ తేజ.
+
+---
+
+## English version (what it was written from)
 
 If there's someone you've grown with over the years, this is for you.
 
@@ -21,21 +45,17 @@ Some people never realise how important they are to us. So tell them: I grew bec
 
 Send this to someone you've grown with. And follow for more.
 
-· · ·
-
-మీతో. మీ తేజ.
-
 ---
 
 ## On screen (English, 2 to 4 words at a time, as I say them)
 
-1. Someone you've grown with / over the years? / This is for you.
+1. This is for those / who grew up / with you.
 2. Today on Deep Things: / the one who / grows with you.
 3. (The heading **The One Who Grows With You** sits at the top in the white box, from the first frame through the line before the send line. The cover keeps the title.)
-4. We all love watching / the people close to us grow. / It means the most / when they grow / because of you.
+4. Close family / or a friend: / watching them grow / is special. / If it's because of us, / even more special.
 5. I've grown emotionally. / I communicate better. / Because of my wife.
 6. Some people never realise / how important they are to us. / So tell them: / "I grew because of you."
-7. Send this to someone / you've grown with. / Follow for more.
+7. Have someone like this? / Send them this video. / Follow for more.
 8. Sign-off card, silent: మీతో. మీ తేజ. · MEETHO · MEE TEJA · @meetho.tej
 
 ---
@@ -65,6 +85,6 @@ No cutaway clips are planned.
 
 1. **My wife hears it from me before it posts.** She is unnamed in the reel, but the line is about her (voice.md section 8).
 2. **No research claims in the script.** If I add one on camera, I open the research first.
-3. **Telugu:** I write it in my own words when I film. The script changes first to match, and the captions come from it.
+3. **Telugu:** the script above is my own Tenglish. If I change words on camera, the script changes first, and the captions come from it.
 4. Credit is in the caption. Check the title isn't one of Nate's type names.
 5. Nothing is pushed until I say "push it".
